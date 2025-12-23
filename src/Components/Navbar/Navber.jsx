@@ -7,7 +7,7 @@ function Navber() {
     <div className="navbar bg-base-200 flex justify-between shadow-sm">
   <Link to={"/"}>
   <div className="flex-1">
-    <a className="btn btn-ghost text-xl">Phone Store</a>
+    <li className="btn btn-ghost text-xl">Phone Store</li>
   </div></Link>
   <div className="flex-none">
     <ul className="menu menu-horizontal px-1 lg:flex gap-4 lg:gap-8">
